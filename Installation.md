@@ -4,7 +4,7 @@ Die Installation des Modpacks erfolgt in wenigen unkomplizierten Schritten und n
 
 ## Benötigte Ressourcen
 
-Für die Installation werden zwei Ressourcen benötigt, die jeweils separat heruntergeladen werden müssen. Vertrauliche Links sind angehängt. Zum herunterladen klicken.
+Für die Installation werden zwei Ressourcen benötigt, die jeweils separat heruntergeladen werden müssen. Vertrauliche Links sind angehängt und alle Dateien enthalten **garantiert keine** Schadsoftware. Zum herunterladen klicken.
 * [Revelation++ Modpack](https://drive.google.com/uc?export=download&id=1clQpdSrtSS42pZ6TGmG_fETfK_JeG1-z)
 * [MultiMC](https://multimc.org/#Download)
   * [MultiMC für Windows 32/64-Bit direkt herunterladen](https://files.multimc.org/downloads/mmc-stable-win32.zip)
@@ -78,7 +78,11 @@ Nach der Eingabe bestätigt man mit **vierfachem** Drücken der `Enter↵`-Taste
 
 3. Es erscheint in der Mitte des Fensters eine Box zum angeben eines Dateifades. Rechts daneben befindet sich eine `Durchsuchen`-Schaltfläche. Mit einem Klick kann man nun ein drittes Fenster öffnen.
 
-4. Im Fenster mit dem Titel `Modpack auswählen` wählt man nun die aus dem Abschnitt [Benötigte Ressourcen](https://github.com/ViVBling/RevelationPlusPlus/wiki/Installation/#ben%C3%B6tigte-ressourcen) heruntergeladene Datei mit dem Namen `Revelation++.zip` aus. Diese befindet sich höchstwahrscheinlich im Downloads-Ordner.
+4. Im Fenster mit dem Titel `Modpack auswählen` wählt man nun die aus dem Abschnitt [Benötigte Ressourcen](https://github.com/ViVBling/RevelationPlusPlus/wiki/Installation/#ben%C3%B6tigte-ressourcen) heruntergeladene Datei mit dem Namen `Revelation++.zip` aus. Diese befindet sich höchstwahrscheinlich im Downloads-Ordner. Anschließend bestätigt man mit man mit der Schaltfläche `Öffnen` und danach mit `OK`. Falls beim Öffnen des Modpacks Fehler auftreten sollten, lies dir die Seite [Fehler und Probleme](https://github.com/ViVBling/RevelationPlusPlus/wiki/Fehler-und-Probleme) aufmerksam durch.
+
+5. Nach dem Extrahieren, welches automatisch durch MultiMC erfolgt, ist das Modpack nun vollständig installiert und kann entweder mit Klicken auf die rechte Schaltfläche `Starten ▼` oder durch doppelklicken auf das goldene Zahnrad in der oberen linken Ecke ausgeführt werden:
+
+![MagiTech](https://i.postimg.cc/Pq0h5yX0/image.png)
 
 # Warnungen ⚠️
 
