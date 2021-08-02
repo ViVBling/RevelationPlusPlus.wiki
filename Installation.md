@@ -19,4 +19,8 @@ Für die Installation werden zwei Ressourcen benötigt, die jeweils separat heru
 Die Installation von [MultiMC](https://multimc.org/) ist sehr simpel, selbsterklärend und dauert in der Regel nur wenige Minuten.
 
 ### Installation Windows 32/64-Bit
-Nach dem Herunterladen der Datei **mmc-stable-win32.zip** ist diese mit einem Doppelklick zu öffnen. Der Speicherort der heruntergeladenen Datei ist hierbei nicht von Bedeutung und kann auch der Downloads-Ordner bleiben, da die gesamten Dateien nach der erfolgreich abgeschlossenen Installation wieder restlos gelöscht werden können.
+1. Nach dem Herunterladen der Datei **mmc-stable-win32.zip** ist diese **mit einem Doppelklick** zu öffnen. Hierfür kann der standardmäßige Windows-Explorer verwendet werden.
+2. Der Speicherort der heruntergeladenen Datei ist hierbei nicht von großer Bedeutung und darf vorläufig der Downloads-Ordner bleiben, da sich die gesamten Programmbibliotheken im Unterordner **MultiMC** befinden. Nun klickt man auf die sich in der oberen Symbolleiste unter dem Abschnitt **Extrahieren** befindliche Schaltfläche mit der Aufschrift **Alle Extrahieren**.
+3. Anschließend öffnet sich ein Assistenz-Fenster zum Entpacken von ZIP-komprimierten Ordnern. In diesem Fenster gibt man in der Suchleiste den gewünschten Installationspfad des MultiMC-Ordners an. Falls Minecraft bereits auf diesem Computer installiert wurde, empfiehlt es sich, den standardmäßigen Minecraft-Pfad anzugeben:
+  * `%appdata%\.minecraft\`
+    * ![Achtung!](https://i.postimg.cc/LstByLBc/1.png) Dieser Pfad darf nur angegeben werden, wenn Minecraft schon bereits unter diesem Pfad installiert wurde!
