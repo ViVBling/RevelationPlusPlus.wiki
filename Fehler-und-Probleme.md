@@ -1,6 +1,12 @@
 # Fehler und Probleme
 
-## Kontakt
+## Bekannte Probleme und Bugs
+
+### Spielabstürze
+
+[Absturz beim Verwenden von "Creative Harvest" von Extra Utilities 2 #1](https://github.com/ViVBling/RevelationPlusPlus/issues/1#issue-961619226)
+
+## Hilfe &Kontakt
 
 Gerne kannst du die Entwickler von Revelation++ kontaktieren. Hierzu stehen dir mehrere Möglichkeiten zur Verfügung, sortiert nach Empfehlungen:
 
