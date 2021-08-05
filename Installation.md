@@ -1,6 +1,6 @@
 # Installation
 
-Die Installation des Modpacks erfolgt in wenigen unkomplizierten Schritten und nach richtiger Durchführung vollständig problemlos.
+Die Installation des Modpacks erfolgt in wenigen unkomplizierten Schritten und nach richtiger Durchführung vollständig problemlos innerhalb von 3 bis 5 Minuten.
 
 ## Benötigte Ressourcen
 
