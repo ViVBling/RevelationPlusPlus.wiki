@@ -4,9 +4,25 @@
 
 * Vanilla-Blöcke wurden verändert:
 
-  * Der [Befehlsblock](https://minecraft.fandom.com/de/wiki/Befehlsblock) kann nun im Überlebensmodus (nur durch einen Operator) abgebaut, platziert und verwendet werden. Die Härte des Blocks beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
+  * Der [Befehlsblock](https://minecraft.fandom.com/de/wiki/Befehlsblock)
 
-  * Der [Konstruktionsblock](https://minecraft.fandom.com/de/wiki/Konstruktionsblock) kann nun im Überlebensmodus (nur durch einen Operator) abgebaut, platziert und verwendet werden. Die Härte des Blocks beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
+    * kann nun im Überlebensmodus (nur durch einen Operator) abgebaut werden.
+
+    * kann nun im Überlebensmodus (nur durch einen Operator) platziert werden.
+
+    * kann nun im Überlebensmodus (nur durch einen Operator) verwendet werden.
+
+    * Die Härte des Blocks beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
+
+  * Der [Konstruktionsblock](https://minecraft.fandom.com/de/wiki/Konstruktionsblock)
+
+    * kann nun im Überlebensmodus (nur durch einen Operator) abgebaut werden.
+
+    * kann nun im Überlebensmodus (nur durch einen Operator) platziert werden.
+
+    * kann nun im Überlebensmodus (nur durch einen Operator) verwendet werden.
+
+    * Die Härte des Blocks beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
 
 * Neue Werkzeuge hinzugefügt
 
