@@ -2,9 +2,13 @@
 
 ## Inhalte
 
-* Vanilla-Blöcke wurden verändert:
+Die folgende Aufzählung zeigt, welche Features hinzugefügt oder verändert wurden. Für eine genauere Beschreibung, auf die blau gekennzeichneten Texte klicken:
+
+* Vanilla-Blöcke wurden verändert
 
   * Der [Befehlsblock](https://minecraft.fandom.com/de/wiki/Befehlsblock)
+
+    * befindet sich nun im Kreativ-Inventar.
 
     * kann nun im Überlebensmodus (nur durch einen Operator) abgebaut werden.
 
@@ -15,6 +19,8 @@
     * Die Härte des Blocks beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
 
   * Der [Konstruktionsblock](https://minecraft.fandom.com/de/wiki/Konstruktionsblock)
+
+    * befindet sich nun im Kreativ-Inventar.
 
     * kann nun im Überlebensmodus (nur durch einen Operator) abgebaut werden.
 
@@ -36,11 +42,19 @@
 
   * Enderschaufel
 
+    * Ein Rechtsklick wirft eine Enderperle und verbraucht standardmäßig 10 Haltbarkeitspunkte.
+
   * Enderspitzhacke
+
+    * Ein Rechtsklick wirft eine Enderperle und verbraucht standardmäßig 10 Haltbarkeitspunkte.
 
   * Enderaxt
 
+    * Ein Rechtsklick wirft eine Enderperle und verbraucht standardmäßig 10 Haltbarkeitspunkte.
+
   * Enderfeldhacke
+
+    * Ein Rechtsklick wirft eine Enderperle und verbraucht standardmäßig 10 Haltbarkeitspunkte.
 
   * Feuersteinschaufel
 
@@ -55,6 +69,8 @@
   * Grundgesteinschwert
 
   * Enderschwert
+
+    * Ein Rechtsklick wirft eine Enderperle und verbraucht standardmäßig 10 Haltbarkeitspunkte.
 
   * Feuersteinschwert
 
