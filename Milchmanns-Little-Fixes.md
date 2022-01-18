@@ -1,4 +1,4 @@
-**Milchmanns Litte Fixes** (deutsch: _Milchmann's kleine Behebungen_) ist eine Mod von [Milchmann77](https://discordapp.com/users/alexlameymusic#8666) für die Minecraft-Version 1.12.2, die nur im Revelation++ Modpack vorhanden ist. Aktuell befindet sie sich in der Version **12w33**, welche sich wie die [Minecraft-Snapshots](https://minecraft.fandom.com/de/wiki/Versionen#Entwicklungsversionen) ablesen lässt. Diese Versionsangabe findet man auch im Startbildschirm des Spiels.
+**Milchmanns Litte Fixes** (deutsch: _Milchmann's kleine Behebungen_) ist eine Mod von [Milchmann77](https://discordapp.com/users/alexlameymusic#8666) für die Minecraft-Version 1.12.2, die nur im Revelation++ Modpack vorhanden ist. Aktuell befindet sie sich in der Version **22w3**, welche sich wie die [Minecraft-Snapshots](https://minecraft.fandom.com/de/wiki/Versionen#Entwicklungsversionen) ablesen lässt. Diese Versionsangabe findet man auch im Startbildschirm des Spiels, am unteren rechten Rand des Fensters.
 
 ## Inhalte
 
@@ -93,3 +93,15 @@ Die folgende Aufzählung zeigt, welche Features hinzugefügt oder verändert wur
   * Hundescheiße
 
      * Wird (ähnlich wie bei Hühnern das Ei, nur seltener) von ausgewachsenen Wölfen gedroppt.
+
+     * Kann wie Knochenmehl als Düngemittel zum schnelleren Wachstum von Pflanzen benutzt werden.
+
+     * Kann verwendet werden, um Schafe zu färben.
+
+  * Grundgesteintür
+
+     * Verstärkte Alternative der Eisentür.
+
+     * Kann nicht von Hand geöffnet werden (rechtsklicken verursacht "Anklopfen").
+
+     * Die Härte der Tür beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
