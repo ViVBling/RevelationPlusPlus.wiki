@@ -6,7 +6,7 @@
 
 [Absturz beim Verwenden von "Creative Harvest" von Extra Utilities 2 #1](https://github.com/ViVBling/RevelationPlusPlus/issues/1#issue-961619226)
 
-[Absturz beim Platzieren einer "Fassade" von Thermal Dynamics #2](httpy://github.com/ViVBling/RevelationPlusPlus/issues/3)
+[Absturz beim Platzieren einer "Fassade" von Thermal Dynamics #2](https://github.com/ViVBling/RevelationPlusPlus/issues/3#issue-1107374212)
 
 ## Hilfe &Kontakt
 
