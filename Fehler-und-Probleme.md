@@ -4,9 +4,9 @@
 
 ### Spielabstürze
 
-[Absturz beim Verwenden von "Creative Harvest" von Extra Utilities 2 #1](https://github.com/ViVBling/RevelationPlusPlus/issues/1#issue-961619226)
+[Absturz beim Verwenden von "Creative Harvest" von Extra Utilities 2 #1](https://github.com/ViVBling/RevelationPlusPlus/issues/1)
 
-[Absturz beim Platzieren einer "Fassade" von Thermal Dynamics #2](https://github.com/ViVBling/RevelationPlusPlus/issues/3#issue-1107374212)
+[Spiel friert ein, wenn die Befehlseingabe mit einem Tabulator ergänzt werden soll #4](https://github.com/ViVBling/RevelationPlusPlus/issues/4)
 
 ## Hilfe &Kontakt
 
