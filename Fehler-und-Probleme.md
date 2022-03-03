@@ -14,7 +14,7 @@ Gerne kannst du die Entwickler von Revelation++ kontaktieren. Hierzu stehen dir 
 
 * [Issue Tracker](https://github.com/ViVBling/RevelationPlusPlus/issues): Seite zum Melden von Fehlern und Problemen.
   * Am schnellsten.
-* [Discord](http://discord.gg/cGKg5Vz): Gemeinsamer Discord-Server.
+* [Discord](http://discord.gg/dmma4C6SEj): Gemeinsamer Discord-Server.
   * Langsamer.
 
 Alternativ stehen dir die Entwickler persönlich zur Verfügung:
