@@ -84,6 +84,8 @@ Die folgende Aufzählung zeigt, welche Features hinzugefügt oder verändert wur
 
   * Steinrüstung
 
+  * Grundgesteinrüstung
+
 * Neue Nahrung wurde hinzugefügt
 
   * Omlette
@@ -98,6 +100,8 @@ Die folgende Aufzählung zeigt, welche Features hinzugefügt oder verändert wur
 
      * Kann verwendet werden, um Schafe zu färben.
 
+     * Hat den OreDictionary-Eintrag `itemScrap` und kann somit verwendet werden, um [Schrottkasten](https://wiki.industrial-craft.net/index.php/Scrap_Box) herzustellen.
+
   * Grundgesteintür
 
      * Verstärkte Alternative der Eisentür.
@@ -105,3 +109,9 @@ Die folgende Aufzählung zeigt, welche Features hinzugefügt oder verändert wur
      * Kann nicht von Hand geöffnet werden (rechtsklicken verursacht "Anklopfen").
 
      * Die Härte der Tür beträgt standardmäßig 6.000.000, welche sich aber in der Konfigurationsdatei der Mod `milchmannslittlefixes.cfg` jederzeit bearbeiten lässt.
+
+* Neue Geräusche wurden hinzugefügt
+
+  * Furzgeräusche
+
+  * Anklopfgeräusche
