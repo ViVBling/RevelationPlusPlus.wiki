@@ -50,13 +50,11 @@ Nach der Eingabe bestätigt man mit **vierfachem** Drücken der `Enter↵`-Taste
 8. Wenn MultiMC zum ersten Mal ausgeführt wird, frägt die Anwendung nach der gewünschten Sprache. **Deutsch** befindet sich an achter Stelle zwischen dansk (dänisch) und Ελληνικά (griechisch). Nach dem Auswählen drückt man auf die Schaltfläche `Weiter >` in der unteren rechten Ecke.
 
 9. Im nächsten Schritt sollte man den für das Modpack zum Spielen zugewiesenen Arbeitsspeicher (RAM) festlegen. Hierbei sind folgende Punkte zu beachten:
-  * **Minimaler zugewiesener Arbeitsspeicher**: `512㎆` ⇦ Empfohlen sind minimal ½ (50%) des gesamten Arbeitsspeichers des Geräts.
-      * Bei 8㎇ installiertem RAM ⇨ `4096㎆` minimaler zugewiesener Arbeitsspeicher.
+  * **Minimaler zugewiesener Arbeitsspeicher**: `8192㎆` ⇦ Empfohlen sind minimal ½ (50%) des gesamten Arbeitsspeichers des Geräts.
       * Bei 16㎇ installiertem RAM ⇨ `8192㎆` minimaler zugewiesener Arbeitsspeicher.
       * Bei 32㎇ installiertem RAM ⇨ `16384㎆` minimaler zugewiesener Arbeitsspeicher.
       * Bei 64㎇ installiertem RAM ⇨ `32768㎆` minimaler zugewiesener Arbeitsspeicher.
-  * **Maximaler zugewiesener Arbeitsspeicher**: `1024㎆` ⇦ Empfohlen sind maximal ¾ (75%) des gesamten Arbeitsspeichers des Geräts.
-      * Bei 8㎇ installiertem RAM ⇨ `6144㎆` maximaler zugewiesener Arbeitsspeicher.
+  * **Maximaler zugewiesener Arbeitsspeicher**: `12288㎆` ⇦ Empfohlen sind maximal ¾ (75%) des gesamten Arbeitsspeichers des Geräts.
       * Bei 16㎇ installiertem RAM ⇨ `12288㎆` maximaler zugewiesener Arbeitsspeicher.
       * Bei 32㎇ installiertem RAM ⇨ `24576㎆` maximaler zugewiesener Arbeitsspeicher.
       * Bei 64㎇ installiertem RAM ⇨ `49152㎆` maximaler zugewiesener Arbeitsspeicher.
@@ -72,7 +70,7 @@ Nach der Eingabe bestätigt man mit **vierfachem** Drücken der `Enter↵`-Taste
 
 ## Installation von Revelation++
 
-1. Das heruntergeladene Modpack hat eine Größe von 648㎆ (679.845.595 Bytes) und muss nun in MultiMC ausgewählt werden. Dazu klickt man im Hauptfenster von MultiMC auf die Schaltfläche `Instanz hinzufügen` in der oberen linken Ecke.
+1. Das heruntergeladene Modpack hat eine Größe von 689㎆ (722.861.043 Bytes) und muss nun in MultiMC ausgewählt werden. Dazu klickt man im Hauptfenster von MultiMC auf die Schaltfläche `Instanz hinzufügen` in der oberen linken Ecke.
 
 2. Nun öffnet sich ein zweites Fenster, bei dem man in der linken Liste auf den blauen Ordner `Import aus einer Zip-Datei` klickt.
 
