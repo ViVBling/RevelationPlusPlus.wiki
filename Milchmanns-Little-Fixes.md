@@ -1,4 +1,4 @@
-**Milchmanns Litte Fixes** (deutsch: _Milchmann's kleine Behebungen_) ist eine Mod von [Milchmann77](https://discordapp.com/users/alexlameymusic#8666) für die Minecraft-Version 1.12.2, die nur im Revelation++ Modpack vorhanden ist. Aktuell befindet sie sich in der Version **22w3**, welche sich wie die [Minecraft-Snapshots](https://minecraft.fandom.com/de/wiki/Versionen#Entwicklungsversionen) ablesen lässt. Diese Versionsangabe findet man auch im Startbildschirm des Spiels, am unteren rechten Rand des Fensters.
+**Milchmanns Little Fixes** (deutsch: _Milchmann's kleine Behebungen_) ist eine Mod von [Milchmann77](https://discordapp.com/users/alexlameymusic#8666) für die Minecraft-Version 1.12.2, die nur im Revelation++ Modpack vorhanden ist. Aktuell befindet sie sich in der Version **22w3**, welche sich wie die [Minecraft-Snapshots](https://minecraft.fandom.com/de/wiki/Versionen#Entwicklungsversionen) ablesen lässt. Diese Versionsangabe findet man auch im Startbildschirm des Spiels, am unteren rechten Rand des Fensters.
 
 ## Inhalte
 
