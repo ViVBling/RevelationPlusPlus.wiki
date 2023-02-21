@@ -95,4 +95,4 @@ Alternativ noch alle Höchstgeschwindigkeiten bis zum Stillstand:
 
 ## Nutzen der Bremswegberechnung
 
-Mit der Information, wie schnell Schienenfahrzeuge langsamer werden oder vollständig zum Stehen kommen können, ist man nun in der Lage hochkomplexe Bahnhöfe, Abstellanlagen und Zugbeeinflussungssysteme zu konstruieren. Außerdem kann man einen übersichtlich signalisierten Eisenbahnbetrieb im Spiel herstellen.
+Mit der Information, wie schnell Schienenfahrzeuge langsamer werden oder vollständig zum Stehen kommen können, ist man nun in der Lage hochkomplexe Bahnhöfe, Abstellanlagen und Zugbeeinflussungssysteme (zum Beispiel mit Hochgeschwindigkeitsübergangsgleisen) zu konstruieren. Außerdem kann man einen übersichtlich signalisierten Eisenbahnbetrieb im Spiel herstellen.
