@@ -1,4 +1,4 @@
-Ist ein schienengebundenes Fahrzeug (z.B. eine [Lore](https://minecraft.fandom.com/de/wiki/Lore) unterwegs, benötigt dieses ohne Weiteres eine gewisse Distanz, bis es eine bestimmte Geschwindigkeit unterschreitet oder gar ganz zum Stehen kommt. Diese Distanz nennt man fachsprachlich auch [Bremswegabstand](https://de.wikipedia.org/wiki/Bremswegabstand) oder verallgemeinert nur [https://de.wikipedia.org/wiki/Bremsweg](Bremsweg).
+Ist ein schienengebundenes Fahrzeug (z.B. eine [Lore](https://minecraft.fandom.com/de/wiki/Lore) unterwegs, benötigt dieses ohne Weiteres eine gewisse Distanz, bis es eine bestimmte Geschwindigkeit unterschreitet oder gar ganz zum Stehen kommt. Diese Distanz nennt man fachsprachlich auch [Bremswegabstand](https://de.wikipedia.org/wiki/Bremswegabstand) oder verallgemeinert nur [Bremsweg](https://de.wikipedia.org/wiki/Bremsweg).
 
 ## Gleistypen
 
