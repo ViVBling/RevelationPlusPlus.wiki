@@ -70,7 +70,7 @@ Nach der Eingabe bestätigt man mit **vierfachem** Drücken der `Enter↵`-Taste
 
 ## Installation von Revelation++
 
-1. Das heruntergeladene Modpack hat eine Größe von 689㎆ (722.861.043 Bytes) und muss nun in MultiMC ausgewählt werden. Dazu klickt man im Hauptfenster von MultiMC auf die Schaltfläche `Instanz hinzufügen` in der oberen linken Ecke.
+1. Das heruntergeladene Modpack hat eine Größe von 2,36㎇ (2.537.855.955 Bytes) und muss nun in MultiMC ausgewählt werden. Dazu klickt man im Hauptfenster von MultiMC auf die Schaltfläche `Instanz hinzufügen` in der oberen linken Ecke.
 
 2. Nun öffnet sich ein zweites Fenster, bei dem man in der linken Liste auf den blauen Ordner `Import aus einer Zip-Datei` klickt.
 
