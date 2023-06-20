@@ -16,7 +16,7 @@ Für die Installation wird neben MultiMC nur noch eine Datei benötigt, die alle
 
 ## Installation von MultiMC
 
-Falls MultiMC noch nicht installiert wurde, muss dies vor der Installation des Modpacks wie gezeigt [hier](https://github.com/ViVBling/RevelationPlusPlus/wiki/Installation/_edit#installation-von-multimc) nachgestellt werden.
+Falls MultiMC noch nicht installiert wurde, muss dies vor der Installation des Modpacks wie gezeigt [hier](https://github.com/ViVBling/RevelationPlusPlus/wiki/Installation-(alt)#installation-von-multimc) nachgestellt werden.
 
 ## Installation von Revelation++
 
