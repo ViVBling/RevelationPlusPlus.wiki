@@ -20,7 +20,7 @@ Falls MultiMC noch nicht installiert wurde, muss dies vor der Installation des M
 
 ## Installation von Revelation++
 
-1. Die heruntergeladene Batch-Datei hat eine Größe von 4,39㎅ (4.497 Bytes) und **muss** in den `instances`-Ordner von MultiMC abgespeichert werden. Wird diese Datei nicht in den richtigen Pfad installiert, funktioniert die Installation nicht korrekt. Der korrekte Pfad, in den die Batch-Datei abgespeichert werden muss kann ganz einfach gefunden werden, indem man im geöffneten MultiMC-Programm oben auf `Ordner` klickt und anschließend `Öffne Instanz-Ordner` auswählt. Nun öffnet sich im Windows-Explorer ein Ordner, in welchen die Batch-Datei abgespeichert und anschließend ausgeführt werden muss.
+1. Die heruntergeladene Batch-Datei hat eine Größe von 4,81㎅ (4.933 Bytes) und **muss** in den `instances`-Ordner von MultiMC abgespeichert werden. Wird diese Datei nicht in den richtigen Pfad installiert, funktioniert die Installation nicht korrekt. Der korrekte Pfad, in den die Batch-Datei abgespeichert werden muss kann ganz einfach gefunden werden, indem man im geöffneten MultiMC-Programm oben auf `Ordner` klickt und anschließend `Öffne Instanz-Ordner` auswählt. Nun öffnet sich im Windows-Explorer ein Ordner, in welchen die Batch-Datei abgespeichert und anschließend ausgeführt werden muss.
 
 2. Zur Installation führt man `Modpack-Installer.bat` mit einem Doppelklick aus.
 
