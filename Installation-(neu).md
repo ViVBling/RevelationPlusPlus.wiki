@@ -5,7 +5,7 @@ Neuerdings lässt sich das Modpack ganz dynamisch über eine einzelne Batch-Date
 ## Benötigte Ressourcen
 
 Für die Installation wird neben MultiMC nur noch eine Datei benötigt, die alle nötigen Dateien des Modpacks dynamisch herunterlädt.
-* [Modpack Installer.bat](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/main/Modpack%20Installer.bat) (Rechtsklick und `Link speichern unter` auswählen)
+* [Modpack Installer.bat](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/main/ModpackInstaller.bat) (Rechtsklick und `Link speichern unter` auswählen)
 * [MultiMC](https://multimc.org/#Download)
   * [MultiMC für Windows 32/64-Bit direkt herunterladen](https://files.multimc.org/downloads/mmc-stable-win32.zip)
   * [MultiMC für Mac OS X (10.7+) direkt herunterladen](https://files.multimc.org/downloads/mmc-stable-osx64.tar.gz)
