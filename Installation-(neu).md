@@ -15,7 +15,7 @@ Für die Installation wird neben MultiMC nur noch eine Datei benötigt, die alle
   * [Linux](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=248761_8c876547113c4e4aab3c868e9e0ec572)
   * [Linux x64](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=248763_8c876547113c4e4aab3c868e9e0ec572)
   * [Linux x64 RPM](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=248762_8c876547113c4e4aab3c868e9e0ec572)
-* **[Modpack Installer.bat](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/main/ModpackInstaller.bat)** (Rechtsklick und `Link speichern unter…` auswählen)
+* **[Modpack Installer.bat](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/main/ModpackInstaller.bat)** (Rechtsklick, `Link speichern unter…` auswählen und im `instances`-Ordner speichern)
 * **[MultiMC](https://multimc.org/#Download)**
   * [MultiMC für Windows 32/64-Bit direkt herunterladen](https://files.multimc.org/downloads/mmc-stable-win32.zip)
   * [MultiMC für Mac OS X (10.7+) direkt herunterladen](https://files.multimc.org/downloads/mmc-stable-osx64.tar.gz)
