@@ -9,7 +9,7 @@ Du brauchst nur ein Programm (MultiMC), Java und eine kleine Batch-Datei. Danach
 
 1. **Java 8** – ohne geht Minecraft nicht.  
    👉 [Hier klicken für die neueste Version](https://www.java.com/en/download/manual.jsp)  
-   (Wähle einfach die Version für dein Betriebssystem. Wenn du Windows hast: nimm **Windows Offline (64-bit)**. 😉)  
+   (Wähle einfach die Version für dein Betriebssystem. Wenn du Windows hast: nimm **[Windows Offline (64-bit)](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=252322_68ce765258164726922591683c51982c#xd_co_f=YmRjOGMzMjctYzdkZC00NGZjLWE0NDQtNWZmNzdjODIzOWE0~)**. 😉)  
 
 2. **MultiMC** – das Programm, mit dem wir das Modpack starten.  
    👉 [Hier runterladen](https://multimc.org/#Download)  
