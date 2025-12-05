@@ -8,7 +8,7 @@
 
 - Windows-PC mit Internet  
 - [MultiMC](https://multimc.org/#Download) installiert und mindestens einmal gestartet  
-- Den **[Revelation++ Installer](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/refs/heads/main/ModpackInstaller.bat)** (Rechtsklick und `Link speichern unter…`
+- Den **[Revelation++ Installer](https://raw.githubusercontent.com/ViVBling/RevelationPlusPlus/refs/heads/main/ModpackInstaller.bat)** (Rechtsklick und `Link speichern unter…`)
 
 ---
 
