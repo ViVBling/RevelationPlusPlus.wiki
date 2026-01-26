@@ -1,6 +1,6 @@
 # Revelation++ – Schnellstart-Anleitung
 
-> Extrem einfach erklärt – selbst für Anfänger.
+> Extrem einfach erklärt – selbst für [Anfänger](https://www.instagram.com/lilnwa.official).
 
 ---
 
